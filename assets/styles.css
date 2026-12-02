@@ -136,3 +136,27 @@ body::after {
 .film-card .project-details h3 { font-size:clamp(40px,4vw,65px); margin:20px 0 12px; overflow-wrap:break-word; }
 .project-description:empty { display:none; }
 @media(max-width:700px) { .brand-mark {width:46px;height:46px;min-width:46px;} .studio-monogram {font-size:27px;} .hero-monogram {font-size:38px;} .film-card .project-details {width:100%;} }
+/* Adjust studio monogram size */
+brand-mark {
+  width: 76px;
+  height: 76px;
+  min-width: 76px;
+
+  font-family: "Great Vibes", cursive;
+  font-size: 62px;
+  font-weight: 400;
+  line-height: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 8px 0 0;
+  box-sizing: border-box;
+  overflow: visible;
+
+  color: #FFE0BB;
+  text-shadow:
+    0 0 8px rgba(251, 204, 159, 0.8),
+    0 0 20px rgba(218, 155, 112, 0.5);
+}
