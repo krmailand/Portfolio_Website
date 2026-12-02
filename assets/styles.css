@@ -137,7 +137,7 @@ body::after {
 .project-description:empty { display:none; }
 @media(max-width:700px) { .brand-mark {width:46px;height:46px;min-width:46px;} .studio-monogram {font-size:27px;} .hero-monogram {font-size:38px;} .film-card .project-details {width:100%;} }
 /* Adjust studio monogram size */
-brand-mark {
+.brand-mark {
   width: 76px;
   height: 76px;
   min-width: 76px;
