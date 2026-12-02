@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#283a4b" name="theme-color"/>
+  <meta content="Contact Kaedn Rhys Mailand about filmmaking, editing, performance, and creative collaborations." name="description"/>
+  <title>
+   Contact | Kaedn Rhys Mailand
+  </title>
+  <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="assets/styles.css?v=7" rel="stylesheet"/>
+  <script defer="" src="assets/site.js?v=7">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Skip to content
+  </a>
+  <header class="site-header">
+   <a aria-label="Kaedn Rhys Mailand portfolio, opens in a new tab" class="brand" href="index.html" rel="noopener noreferrer" target="_blank">
+    <span class="brand-mark">
+     <span aria-hidden="true" class="studio-monogram">
+      M
+     </span>
+    </span>
+    <span class="brand-label">
+     MAILAND STUDIOS
+     <small>
+      KAEDN RHYS MAILAND
+     </small>
+    </span>
+   </a>
+   <button aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" type="button">
+    <span>
+    </span>
+    <span>
+    </span>
+   </button>
+   <nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+    <a href="index.html" rel="noopener noreferrer" target="_blank">
+     Portfolio
+     <span class="nav-arrow">
+      ↗
+     </span>
+    </a>
+    <a href="about.html" rel="noopener noreferrer" target="_blank">
+     About me
+     <span class="nav-arrow">
+      ↗
+     </span>
+    </a>
+    <a aria-current="page" class="active" href="contact.html" rel="noopener noreferrer" target="_blank">
+     Contact
+     <span class="nav-arrow">
+      ↗
+     </span>
+    </a>
+   </nav>
+  </header>
+  <main id="main">
+   <section class="inner-hero wrap">
+    <p class="eyebrow accent">
+     03 / CONTACT
+    </p>
+    <h1>
+     Tell me your
+     <br/>
+     <em>
+      idea.
+     </em>
+    </h1>
+    <p class="page-intro">
+     Have a project, a question, or an idea worth exploring? I'd love to hear about it.
+    </p>
+   </section>
+   <div class="wrap">
+    <div class="page-divider">
+    </div>
+    <section aria-label="Contact form" class="contact-grid">
+     <div class="contact-sidebar">
+      <span class="asterisk">
+       ✳
+      </span>
+      <h2>
+       Let's talk
+       <br/>
+       creativity.
+      </h2>
+      <p>
+       Whether it's a film, an edit, a collaboration, or something completely unexpected, start here.
+      </p>
+      <p class="form-note">
+       Fill out the form, and your message will be delivered directly to my inbox.
+      </p>
+     </div>
+     <form action="https://formsubmit.co/ajax/studiosofdesign@outlook.com" class="contact-form" id="contact-form" method="POST">
+      <input name="_subject" type="hidden" value="New portfolio contact form message"/>
+      <input name="_captcha" type="hidden" value="true"/>
+      <input aria-hidden="true" autocomplete="off" class="honeypot" name="_honey" tabindex="-1" type="text"/>
+      <div class="field-row">
+       <label for="name">
+        Your name
+        <span>
+         *
+        </span>
+       </label>
+       <input autocomplete="name" id="name" name="name" placeholder="How should I address you?" required="" type="text"/>
+      </div>
+      <div class="field-row">
+       <label for="email">
+        Your email
+        <span>
+         *
+        </span>
+       </label>
+       <input autocomplete="email" id="email" name="email" placeholder="you@example.com" required="" type="email"/>
+      </div>
+      <div class="field-row">
+       <label for="reason">
+        What are you reaching out about?
+       </label>
+       <select id="reason" name="project_type">
+        <option value="">
+         Select a topic (optional)
+        </option>
+        <option>
+         Filmmaking
+        </option>
+        <option>
+         Video editing
+        </option>
+        <option>
+         Performance
+        </option>
+        <option>
+         Collaboration
+        </option>
+        <option>
+         Something else
+        </option>
+       </select>
+      </div>
+      <div class="field-row">
+       <label for="message">
+        Your message
+        <span>
+         *
+        </span>
+       </label>
+       <textarea id="message" name="message" placeholder="Tell me a little about your project..." required="" rows="6"></textarea>
+      </div>
+      <button class="pill-button send-button" type="submit">
+       Send message
+       <span aria-hidden="true">
+        ↗
+       </span>
+      </button>
+      <p aria-live="polite" class="form-status" id="form-status">
+      </p>
+     </form>
+    </section>
+   </div>
+  </main>
+  <footer class="site-footer wrap">
+   <div>
+    <span class="footer-brand">
+     MAILAND STUDIOS
+     <span class="accent">
+      .
+     </span>
+    </span>
+    <p>
+     Films, stories &amp; a little wonder.
+    </p>
+   </div>
+   <div class="footer-links">
+    <a href="index.html" rel="noopener noreferrer" target="_blank">
+     Portfolio ↗
+    </a>
+    <a href="about.html" rel="noopener noreferrer" target="_blank">
+     About ↗
+    </a>
+    <a href="contact.html" rel="noopener noreferrer" target="_blank">
+     Contact ↗
+    </a>
+   </div>
+   <span class="copyright">
+    ©
+    <span data-year="">
+    </span>
+    Kaedn Rhys Mailand
+   </span>
+  </footer>
+  <script>
+   // Submit without letting FormSubmit choose the return destination.
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.getElementById('contact-form');
+  const status = document.getElementById('form-status');
+  const button = form.querySelector('button[type="submit"]');
+  const destination = 'https://krmailand.github.io/Mailand-Studios-Portfolio/thank-you.html';
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+
+    button.disabled = true;
+    button.textContent = 'Sending...';
+    status.textContent = 'Sending your message...';
+    status.classList.remove('error');
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' }
+      });
+      if (!response.ok) throw new Error('Server rejected the request');
+      const result = await response.json();
+      if (result.success !== true && result.success !== 'true') {
+        throw new Error(result.message || 'Submission was not confirmed');
+      }
+      window.location.assign(destination);
+    } catch (error) {
+      console.error('Contact submission failed:', error);
+      status.textContent = 'Your message could not be confirmed as sent. Please try again.';
+      status.classList.add('error');
+      button.disabled = false;
+      button.innerHTML = 'Send message <span aria-hidden="true">↗</span>';
+    }
+  });
+});
+  </script>
+ </body>
+</html>
