@@ -136,27 +136,77 @@ body::after {
 .film-card .project-details h3 { font-size:clamp(40px,4vw,65px); margin:20px 0 12px; overflow-wrap:break-word; }
 .project-description:empty { display:none; }
 @media(max-width:700px) { .brand-mark {width:46px;height:46px;min-width:46px;} .studio-monogram {font-size:27px;} .hero-monogram {font-size:38px;} .film-card .project-details {width:100%;} }
-/* Adjust studio monogram size */
+
+/* FINAL STUDIO LOGO FIX */
+
+/* Navigation logo frame */
 .brand-mark {
-  width: 76px;
-  height: 76px;
-  min-width: 76px;
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  overflow: visible;
+}
+
+/* Navigation cursive M */
+.studio-monogram {
+  font-family: "Great Vibes", cursive;
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1;
+  padding: 0;
+  margin: 0;
+  transform: translate(-2px, 4px);
+}
+
+/* Large homepage cursive M */
+.hero-identity .hero-monogram {
+  width: 90px;
+  height: 90px;
+  min-width: 90px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
 
   font-family: "Great Vibes", cursive;
-  font-size: 62px;
+  font-size: 68px;
   font-weight: 400;
   line-height: 1;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  padding: 6px 8px 0 0;
-  box-sizing: border-box;
+  padding: 6px 5px 0 0;
+  margin: 0;
+  letter-spacing: 0;
   overflow: visible;
+}
 
+/* Warm copper glow */
+.studio-monogram,
+.hero-identity .hero-monogram {
   color: #FFE0BB;
   text-shadow:
-    0 0 8px rgba(251, 204, 159, 0.8),
-    0 0 20px rgba(218, 155, 112, 0.5);
+    0 0 3px #FFF4DA,
+    0 0 10px #FBCC9F,
+    0 0 22px rgba(218, 155, 112, 0.65);
+}
+
+/* Mobile logo sizing */
+@media (max-width: 700px) {
+  .brand-mark {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+  }
+
+  .studio-monogram {
+    font-size: 34px;
+  }
+
+  .hero-identity .hero-monogram {
+    width: 72px;
+    height: 72px;
+    min-width: 72px;
+    font-size: 52px;
+  }
 }
