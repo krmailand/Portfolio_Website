@@ -285,3 +285,22 @@ h3 em,
   letter-spacing: 3px;
   color: #FBCC9F;
 }
+/* Instagram social link */
+
+.instagram-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #FBCC9F;
+  text-decoration: none;
+  transition: color 0.3s, filter 0.3s;
+}
+
+.instagram-link:hover {
+  color: #FFE0BB;
+  filter: drop-shadow(0 0 6px #FBCC9F);
+}
+
+.instagram-link svg {
+  flex-shrink: 0;
+}
